@@ -1,0 +1,12 @@
+{
+  "name": "hfijs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler pages dev dist",
+    "deploy": "wrangler pages deploy dist --project-name hfijs"
+  },
+  "devDependencies": {
+    "wrangler": "4.156.0"
+  }
+}
