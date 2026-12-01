@@ -6,6 +6,6 @@ The site is static. Edit the HTML, styles, scripts and original media directly i
 
 From the project root with Node.js 24 installed, run `npm ci`, then `npm run dev`. Wrangler prints the local URL.
 
-## Cloudflare Pages
+## Cloudflare Workers
 
-Use `dist` as the build output directory and leave the build command empty. For a direct deployment, authenticate Wrangler with the intended Cloudflare account, then run `npm run deploy` from the project root. The configured Pages project name is `hfijs`.
+This site is configured for Cloudflare Workers Static Assets in `wrangler.toml` (`[assets].directory = "./dist"`). In Cloudflare Workers Builds, leave the build command empty and use `npx wrangler deploy` as the deploy command. For a direct deployment, authenticate Wrangler with the intended Cloudflare account, then run `npm run deploy` from the project root. The configured Worker name is `hfijs`.
